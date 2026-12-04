@@ -4,7 +4,7 @@
 
 > **版本**：v2.0.0
 > 
-> 受动极必要性定理（The Necessity of the Passive Pole）
+> 受动极必要性定理（*The Necessity of the Passive Pole*）
 > 
 > **性质**：全集总结论。不复述哲学论证。
 
