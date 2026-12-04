@@ -17,7 +17,7 @@ Copyright (c) 2026: loweswang
 
 - [**序言**](#序言)
 #
-- **工程篇**
+- [**工程篇**](TDA/list.md)
 - [一. 矛盾全景：当前AI合一范式的内在冲突与工程张力](矛盾全景_当前AI合一范式的内在冲突与工程张力1.md)
 - [二. 设计哲学：TDA 三层双视角辩证架构设计文档](/TDA/list.md)
 - [三. 双相理论（Dual-Phase Theory）](/TDA/dual-phase-theory.md)
