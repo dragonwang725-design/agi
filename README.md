@@ -23,8 +23,9 @@ Copyright (c) 2026: loweswang
 - [三. 双相理论（Dual-Phase Theory）](/TDA/dual-phase-theory.md)
 - [四. 生成式 AI 系统的判断资格失效](v3.0.md)
 - [五. 参考实现与演示](demo_v2.py)：
-1. [NMP 空模型引擎 v2.0 核心实现演示版](nmp_integrated.py)
-2. [v2.0 两大新功能的演示脚本](demo_v2.py)
+> [NMP 空模型引擎 v2.0 核心实现演示版](nmp_integrated.py)
+> 
+> [v2.0 两大新功能的演示脚本](demo_v2.py)
 - [六. The Null Model Paradigm: Constraint-First Architecture for Reliable LLM Agents](Zenodo20463703.pdf)
 - [七. TDA/NMP架构原理与工程特性说明](/m4.md)
 
